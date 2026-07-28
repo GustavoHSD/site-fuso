@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fuso Ferramentas | Ferramentas e Eletrônicos em Arapongas</title>
+  <meta name="description" content="Sua loja de ferramentas, selantes PU40, pressostatos e eletrônicos em Arapongas - PR. Compre online via Shopee, Mercado Livre ou WhatsApp." />
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              orange: '#FF5B00',
+              orangeDark: '#E05000',
+              charcoal: '#1E2229',
+              darker: '#16191E',
+              yellow: '#FFC107',
+              lightGray: '#F8F9FA'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-brand-lightGray text-brand-charcoal font-sans antialiased selection:bg-brand-orange selection:text-white">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="bg-brand-charcoal text-white text-xs md:text-sm py-2 px-4 text-center font-medium border-b border-gray-800">
+    <span class="inline-flex items-center gap-2">
+      <span class="inline-block w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+      Atendimento Rápido via WhatsApp | Envio para todo o Brasil
+    </span>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- LOGO -->
+      <a href="#" class="flex items-center gap-3 group">
+        <img src="assets/logo-fuso.jpg" alt="Fuso Ferramentas Logo" class="h-14 w-auto object-contain rounded-xl transition-transform group-hover:scale-105 shadow-sm" />
+      </a>
+
+      <!-- DESKTOP NAV LINKS -->
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-gray-700">
+        <a href="#inicio" class="hover:text-brand-orange transition-colors">Início</a>
+        <a href="#marketplaces" class="hover:text-brand-orange transition-colors">Onde Comprar</a>
+        <a href="#produtos" class="hover:text-brand-orange transition-colors">Promoções</a>
+        <a href="#localizacao" class="hover:text-brand-orange transition-colors">Localização</a>
+      </nav>
+
+      <!-- HEADER CTA BUTTON -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/5543991451658" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold px-4 py-2.5 rounded-lg shadow-sm hover:shadow transition-all text-sm">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Falar no WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative bg-brand-charcoal text-white pt-12 pb-20 md:py-24 overflow-hidden">
+      <!-- Background Decorative Grid -->
+      <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#FF5B00_1px,transparent_1px)] [background-size:16px_16px]"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid md:grid-cols-12 gap-12 items-center">
+          
+          <div class="md:col-span-7 space-y-6 text-center md:text-left">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-orange/20 border border-brand-orange/40 text-brand-orange text-xs md:text-sm font-semibold">
+              <i data-lucide="shield-check" class="w-4 h-4"></i>
+              Loja Física &amp; e-Commerce em Arapongas
+            </div>
+            
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+              Sua Loja de Ferramentas e Eletrônicos em <span class="text-brand-orange">Arapongas</span>
+            </h1>
+            
+            <p class="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto md:mx-0">
+              Encontre as melhores marcas, ofertas imbatíveis e atendimento rápido direto via WhatsApp, marketplaces ou presencialmente em nossa loja física.
+            </p>
+
+            <!-- ACTION BUTTONS -->
+            <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 pt-2">
+              <a href="https://wa.me/5543991451658" target="_blank" rel="noopener noreferrer" 
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-brand-orange hover:bg-brand-orangeDark text-white text-base font-bold px-7 py-4 rounded-xl shadow-lg shadow-brand-orange/30 hover:shadow-brand-orange/50 transition-all transform hover:-translate-y-0.5">
+                <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                Comprar no WhatsApp (43) 99145-1658
+              </a>
+
+              <a href="#marketplaces" 
+                 class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gray-800 hover:bg-gray-700 text-white text-base font-semibold px-6 py-4 rounded-xl border border-gray-700 transition-all">
+                <span>Ver Catálogo Online</span>
+                <i data-lucide="arrow-down" class="w-4 h-4"></i>
+              </a>
+            </div>
+
+            <!-- TRUST BADGES -->
+            <div class="pt-8 border-t border-gray-800 grid grid-cols-3 gap-4 text-center md:text-left">
+              <div>
+                <div class="text-xl sm:text-2xl font-bold text-brand-yellow">9+ Anos</div>
+                <div class="text-xs text-gray-400">De História</div>
+              </div>
+              <div>
+                <div class="text-xl sm:text-2xl font-bold text-white">Envio Rápido</div>
+                <div class="text-xs text-gray-400">Para todo o Brasil</div>
+              </div>
+              <div>
+                <div class="text-xl sm:text-2xl font-bold text-white">Atendimento</div>
+                <div class="text-xs text-gray-400">Local e Personalizado</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- HERO VISUAL / PROMO BANNER -->
+          <div class="md:col-span-5">
+            <div class="relative bg-gradient-to-br from-gray-800 to-brand-darker p-6 sm:p-8 rounded-2xl border border-gray-700/80 shadow-2xl">
+              <span class="absolute -top-3 -right-3 bg-brand-yellow text-brand-charcoal text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                Destaques da Loja
+              </span>
+              <h3 class="text-xl font-bold text-white mb-4">Linha Industrial &amp; Manutenção</h3>
+              <ul class="space-y-3.5 text-sm text-gray-300">
+                <li class="flex items-center gap-3">
+                  <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-orange flex-shrink-0"></i>
+                  <span>Pressostatos e componentes elétricos</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-orange flex-shrink-0"></i>
+                  <span>Selantes PU40, Fitas Multiuso e Vedações</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-orange flex-shrink-0"></i>
+                  <span>Óleos e lubrificantes para compressores</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-orange flex-shrink-0"></i>
+                  <span>Eletrônicos e acessórios para obra/casa</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-4 border-t border-gray-700/60">
+                <a href="https://wa.me/5543991451658" target="_blank" rel="noopener noreferrer" class="text-brand-yellow text-sm font-bold flex items-center justify-between hover:underline">
+                  <span>Consulte estoque e orçamentos</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MARKETPLACE HUB SECTION -->
+    <section id="marketplaces" class="py-16 md:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-charcoal tracking-tight">
+            Compre Conosco nos Principais Marketplaces
+          </h2>
+          <p class="text-gray-600 mt-2 text-base">
+            Escolha sua plataforma preferida para garantir praticidade, pagamento facilitado e entrega rápida.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- SHOPEE CARD -->
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-200 hover:border-orange-500 hover:shadow-xl transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-14 flex items-center mb-4 group-hover:scale-105 transition-transform origin-left">
+                <img src="assets/shopee_logo.svg" alt="Shopee" class="h-10 w-auto object-contain" />
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Loja Oficial Shopee</h3>
+              <p class="text-gray-600 text-sm mb-6">
+                Aproveite cupons de frete grátis, promoções exclusivas e parcelamento direto pela Shopee.
+              </p>
+            </div>
+            <a href="https://shopee.com.br/fusoferramentas" target="_blank" rel="noopener noreferrer" 
+               class="w-full inline-flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-bold py-3 px-4 rounded-xl transition-colors text-sm">
+              <span>Visitar Loja no Shopee</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- MERCADO LIVRE CARD -->
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-200 hover:border-yellow-500 hover:shadow-xl transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-14 flex items-center mb-4 group-hover:scale-105 transition-transform origin-left">
+                <img src="assets/mercadolivre_logo.webp" alt="Mercado Livre" class="h-10 w-auto object-contain" />
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Catálogo Mercado Livre</h3>
+              <p class="text-gray-600 text-sm mb-6">
+                Entrega rápida e compra garantida. Confira nossos produtos listados no Mercado Livre.
+              </p>
+            </div>
+            <a href="https://lista.mercadolivre.com.br/_CustId_166898016" target="_blank" rel="noopener noreferrer" 
+               class="w-full inline-flex items-center justify-center gap-2 bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-bold py-3 px-4 rounded-xl transition-colors text-sm">
+              <span>Ver Lista no Mercado Livre</span>
+              <i data-lucide="external-link" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- WHATSAPP DIRECT CARD -->
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-200 hover:border-green-500 hover:shadow-xl transition-all flex flex-col justify-between group sm:col-span-2 lg:col-span-1">
+            <div>
+              <div class="h-14 flex items-center mb-4 group-hover:scale-105 transition-transform origin-left">
+                <img src="assets/whatsapp_logo.png" alt="WhatsApp" class="h-32 w-auto object-contain" />
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-2">Vendas Diretas / Atacado</h3>
+              <p class="text-gray-600 text-sm mb-6">
+                Condições especiais para compras em quantidade, orçamentos rápidos e retirada local.
+              </p>
+            </div>
+            <a href="https://wa.me/5543991451658" target="_blank" rel="noopener noreferrer" 
+               class="w-full inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-xl transition-colors text-sm">
+              <span>Atendimento Direto WhatsApp</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS / CATEGORIES SHOWCASE -->
+    <section id="produtos" class="py-16 md:py-20 bg-brand-lightGray border-t border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+          <div>
+            <span class="text-brand-orange font-bold text-sm tracking-wider uppercase">Nosso Portfólio</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-charcoal mt-1">Categorias em Destaque</h2>
+          </div>
+          <p class="text-gray-600 text-sm md:text-base max-w-md mt-2 md:mt-0">
+            Produtos selecionados com foco em alta eficiência, durabilidade e pronto atendimento.
+          </p>
+        </div>
+
+        <!-- FEATURED CATEGORY SPOTLIGHT: PISTÕES E PEÇAS DE REPOSIÇÃO -->
+        <div class="mb-10 bg-white rounded-3xl p-6 md:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-shadow grid lg:grid-cols-12 gap-6 md:gap-8 items-center">
+          
+          <!-- Interactive Image Carousel Column -->
+          <div id="pistoes-carousel-container" class="lg:col-span-5 relative group rounded-2xl overflow-hidden bg-gray-50 border border-gray-100 aspect-square sm:aspect-video md:aspect-[4/3] flex items-center justify-center">
+            
+            <!-- Slides Track -->
+            <div id="pistoes-carousel-track" class="flex w-full h-full transition-transform duration-500 ease-out">
+              <div class="w-full h-full flex-shrink-0 p-4 flex items-center justify-center">
+                <img src="assets/pistoes_slide_1.webp" alt="Kit Pistão Hatsuta S40" class="max-w-full max-h-full object-contain hover:scale-105 transition-transform duration-300" />
+              </div>
+              <div class="w-full h-full flex-shrink-0 p-4 flex items-center justify-center">
+                <img src="assets/pistoes_slide_2.webp" alt="Kit Hatsuta Reparo S25" class="max-w-full max-h-full object-contain hover:scale-105 transition-transform duration-300" />
+              </div>
+              <div class="w-full h-full flex-shrink-0 p-4 flex items-center justify-center">
+                <img src="assets/pistoes_slide_3.webp" alt="Válvula Bomba Hatzuta S40" class="max-w-full max-h-full object-contain hover:scale-105 transition-transform duration-300" />
+              </div>
+              <div class="w-full h-full flex-shrink-0 p-4 flex items-center justify-center">
+                <img src="assets/pistoes_slide_4.webp" alt="Jogo Hatsuta Completo S40" class="max-w-full max-h-full object-contain hover:scale-105 transition-transform duration-300" />
+              </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <button id="pistoes-prev-btn" aria-label="Anterior" class="absolute left-3 top-1/2 -translate-y-1/2 bg-gray-900/60 hover:bg-gray-900 text-white p-2 rounded-full opacity-80 group-hover:opacity-100 transition-opacity shadow-md z-10">
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button id="pistoes-next-btn" aria-label="Próximo" class="absolute right-3 top-1/2 -translate-y-1/2 bg-gray-900/60 hover:bg-gray-900 text-white p-2 rounded-full opacity-80 group-hover:opacity-100 transition-opacity shadow-md z-10">
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Pagination Dots -->
+            <div id="pistoes-carousel-dots" class="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+              <button class="w-5 h-2.5 rounded-full bg-brand-orange transition-all" data-index="0"></button>
+              <button class="w-2.5 h-2.5 rounded-full bg-gray-300 transition-all" data-index="1"></button>
+              <button class="w-2.5 h-2.5 rounded-full bg-gray-300 transition-all" data-index="2"></button>
+              <button class="w-2.5 h-2.5 rounded-full bg-gray-300 transition-all" data-index="3"></button>
+            </div>
+          </div>
+          <div class="lg:col-span-7 flex flex-col justify-center">
+            <span class="inline-block bg-brand-orange/10 text-brand-orange text-xs font-bold px-3 py-1 rounded-full w-fit mb-3">
+              Destaque em Peças de Reposição
+            </span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-brand-charcoal mb-3">
+              Pistões &amp; Peças para Compressores
+            </h3>
+            <p class="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
+              Linha completa de pistões, anéis de vedação, bielas, válvulas e kits de reparo para compressores de ar industriais e automotivos. Peças de altíssima durabilidade para manter o máximo desempenho do seu equipamento.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <a href="https://wa.me/5543991451658?text=Olá!%20Gostaria%20de%20consultar%20pistões%20e%20peças%20de%20reposição%20para%20compressores" target="_blank" rel="noopener noreferrer" 
+                 class="inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-orangeDark text-white font-bold py-3 px-6 rounded-xl transition-colors text-sm shadow-md">
+                <span>Consultar Peças no WhatsApp</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="https://lista.mercadolivre.com.br/_CustId_166898016" target="_blank" rel="noopener noreferrer" 
+                 class="inline-flex items-center gap-2 bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold py-3 px-6 rounded-xl transition-colors text-sm border border-gray-300">
+                <span>Ver no Mercado Livre</span>
+                <i data-lucide="external-link" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Category 1 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow border border-gray-200 flex flex-col justify-between">
+            <div class="p-6">
+              <span class="inline-block bg-brand-yellow/20 text-yellow-800 text-xs font-bold px-2.5 py-1 rounded mb-3">
+                Linha Industrial
+              </span>
+              <h3 class="text-lg font-bold text-gray-900 mb-2">Pressostatos &amp; Componentes</h3>
+              <p class="text-gray-600 text-xs leading-relaxed">
+                Pressostatos de alta precisão e peças de reposição para compressores e sistemas de automação.
+              </p>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <a href="https://wa.me/5543991451658?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Pressostatos" target="_blank" rel="noopener noreferrer" 
+                 class="text-xs font-bold text-brand-orange hover:text-brand-orangeDark flex items-center gap-1">
+                <span>Consultar Modelos</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow border border-gray-200 flex flex-col justify-between">
+            <div class="p-6">
+              <span class="inline-block bg-brand-orange/10 text-brand-orange text-xs font-bold px-2.5 py-1 rounded mb-3">
+                Alta Fixação
+              </span>
+              <h3 class="text-lg font-bold text-gray-900 mb-2">Vedações &amp; Selantes</h3>
+              <p class="text-gray-600 text-xs leading-relaxed">
+                Selante PU 40, fitas crepe, fitas crepe/multiuso e soluções para vedação de alto desempenho.
+              </p>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <a href="https://wa.me/5543991451658?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Selantes%20e%20PU40" target="_blank" rel="noopener noreferrer" 
+                 class="text-xs font-bold text-brand-orange hover:text-brand-orangeDark flex items-center gap-1">
+                <span>Ver Opções</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow border border-gray-200 flex flex-col justify-between">
+            <div class="p-6">
+              <span class="inline-block bg-blue-100 text-blue-800 text-xs font-bold px-2.5 py-1 rounded mb-3">
+                Manutenção
+              </span>
+              <h3 class="text-lg font-bold text-gray-900 mb-2">Lubrificantes &amp; Óleos</h3>
+              <p class="text-gray-600 text-xs leading-relaxed">
+                Óleos protetivos e lubrificantes especiais para compressores e manutenção de equipamentos.
+              </p>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <a href="https://wa.me/5543991451658?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Lubrificantes" target="_blank" rel="noopener noreferrer" 
+                 class="text-xs font-bold text-brand-orange hover:text-brand-orangeDark flex items-center gap-1">
+                <span>Orçar Lubrificantes</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Category 4 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow border border-gray-200 flex flex-col justify-between">
+            <div class="p-6">
+              <span class="inline-block bg-green-100 text-green-800 text-xs font-bold px-2.5 py-1 rounded mb-3">
+                Residencial &amp; Obra
+              </span>
+              <h3 class="text-lg font-bold text-gray-900 mb-2">Interruptores &amp; Elétrica</h3>
+              <p class="text-gray-600 text-xs leading-relaxed">
+                Linha completa de tomada, interruptores e materiais elétricos com facilidade de instalação.
+              </p>
+            </div>
+            <div class="px-6 pb-6 pt-0">
+              <a href="https://wa.me/5543991451658?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Materiais%20Elétricos" target="_blank" rel="noopener noreferrer" 
+                 class="text-xs font-bold text-brand-orange hover:text-brand-orangeDark flex items-center gap-1">
+                <span>Ver Catálogo</span>
+                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PHYSICAL STORE LOCATION & HOURS -->
+    <section id="localizacao" class="py-16 md:py-20 bg-white border-t border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- STORE INFO -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-brand-orange font-bold text-sm tracking-wider uppercase">Venha nos Visitar</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-charcoal mt-1">Nossa Loja Física</h2>
+            </div>
+
+            <!-- Address Card -->
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-gray-50 border border-gray-200">
+              <div class="p-3 bg-brand-orange/10 text-brand-orange rounded-lg">
+                <i data-lucide="map-pin" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 text-sm">Endereço</h4>
+                <p class="text-gray-600 text-sm mt-0.5">
+                  Rua Acantiso, 420 - Vila Sampaio<br />
+                  Arapongas - PR, 86701-520
+                </p>
+              </div>
+            </div>
+
+            <!-- Opening Hours -->
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-gray-50 border border-gray-200">
+              <div class="p-3 bg-brand-orange/10 text-brand-orange rounded-lg">
+                <i data-lucide="clock" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 text-sm">Horário de Funcionamento</h4>
+                <p class="text-gray-600 text-xs mt-1">
+                  <strong>Segunda a Sexta:</strong> 08:00 às 18:00<br />
+                  <strong>Sábado:</strong> 08:00 às 12:00<br />
+                  <span class="text-gray-500 italic">Atendimento online contínuo pelo WhatsApp.</span>
+                </p>
+              </div>
+            </div>
+
+            <!-- Special Schedule Banner -->
+            <div class="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs leading-relaxed flex items-center gap-3">
+              <i data-lucide="alert-circle" class="w-5 h-5 text-amber-600 flex-shrink-0"></i>
+              <span>Feriados e datas comemorativas podem ter horário diferenciado. Confirme pelo WhatsApp antes de vir!</span>
+            </div>
+
+            <a href="https://maps.google.com/?q=Rua+Acantiso+420+Arapongas+PR" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 bg-brand-charcoal hover:bg-gray-800 text-white font-bold px-5 py-3 rounded-xl transition-colors text-sm">
+              <i data-lucide="navigation" class="w-4 h-4"></i>
+              <span>Abrir no Google Maps</span>
+            </a>
+          </div>
+
+          <!-- GOOGLE MAPS IFRAME -->
+          <div class="lg:col-span-7 h-[350px] sm:h-[420px] rounded-2xl overflow-hidden shadow-md border border-gray-200">
+            <iframe 
+              title="Localização Fuso Ferramentas"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3662.336183887083!2d-51.4316973!3d-23.412192!2m3!1f0!0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ececc08ef48d8b%3A0x6a053c06dbebc8!2sRua%20Acantiso%2C%20420%20-%20Vila%20Sampaio%2C%20Arapongas%20-%20PR!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-charcoal text-gray-300 py-12 border-t border-gray-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-gray-800">
+        
+        <!-- COL 1: BRAND -->
+        <div class="space-y-4">
+          <img src="assets/logo-fuso.jpg" alt="Fuso Ferramentas Logo" class="h-12 w-auto object-contain rounded-xl border border-gray-700/50" />
+          <p class="text-xs text-gray-400 leading-relaxed">
+            Fuso Ferramentas — Qualidade e confiança em ferramentas, selantes, pressostatos e componentes eletro-eletrônicos.
+          </p>
+        </div>
+
+        <!-- COL 2: QUICK LINKS -->
+        <div>
+          <h4 class="text-white text-sm font-bold mb-3">Canais de Venda</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="https://shopee.com.br/fusoferramentas" target="_blank" class="hover:text-brand-orange transition-colors">Shopee Oficial</a></li>
+            <li><a href="https://lista.mercadolivre.com.br/_CustId_166898016" target="_blank" class="hover:text-brand-orange transition-colors">Mercado Livre</a></li>
+            <li><a href="https://wa.me/5543991451658" target="_blank" class="hover:text-brand-orange transition-colors">Vendas no WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <!-- COL 3: CONTACT -->
+        <div>
+          <h4 class="text-white text-sm font-bold mb-3">Contato &amp; Social</h4>
+          <ul class="space-y-2 text-xs">
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4 text-brand-orange"></i>
+              <span>(43) 99145-1658</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="instagram" class="w-4 h-4 text-brand-orange"></i>
+              <a href="https://instagram.com/fusoferramentas" target="_blank" class="hover:text-brand-orange">@fusoferramentas</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- COL 4: LOCATION -->
+        <div>
+          <h4 class="text-white text-sm font-bold mb-3">Endereço</h4>
+          <p class="text-xs text-gray-400 leading-relaxed">
+            Rua Acantiso, 420 - Vila Sampaio<br />
+            Arapongas - PR<br />
+            CEP: 86701-520
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+        <p>&copy; 2026 Fuso Ferramentas. Todos os direitos reservados.</p>
+        <p>Arapongas - Paraná</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PERSISTENT FLOATING WHATSAPP CTA BUTTON -->
+  <a href="https://wa.me/5543991451658" target="_blank" rel="noopener noreferrer" 
+     aria-label="Atendimento pelo WhatsApp"
+     class="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white p-3.5 rounded-full shadow-2xl hover:scale-110 transition-all flex items-center justify-center border-2 border-white group">
+    <i data-lucide="message-circle" class="w-8 h-8"></i>
+    <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out text-xs font-bold pl-0 group-hover:pl-2">
+      Falar no WhatsApp
+    </span>
+  </a>
+
+  <!-- Initialize Lucide Icons & Carousel -->
+  <script>
+    lucide.createIcons();
+
+    // Product Image Carousel Controller
+    document.addEventListener('DOMContentLoaded', () => {
+      const track = document.getElementById('pistoes-carousel-track');
+      const prevBtn = document.getElementById('pistoes-prev-btn');
+      const nextBtn = document.getElementById('pistoes-next-btn');
+      const dotsContainer = document.getElementById('pistoes-carousel-dots');
+      const container = document.getElementById('pistoes-carousel-container');
+
+      if (!track || !prevBtn || !nextBtn || !dotsContainer) return;
+
+      const dots = Array.from(dotsContainer.querySelectorAll('button'));
+      const totalSlides = dots.length;
+      let currentIndex = 0;
+      let autoPlayTimer = null;
+
+      function updateSlide(index) {
+        currentIndex = (index + totalSlides) % totalSlides;
+        track.style.transform = `translateX(-${currentIndex * 100}%)`;
+        dots.forEach((dot, idx) => {
+          if (idx === currentIndex) {
+            dot.classList.remove('bg-gray-300', 'w-2.5');
+            dot.classList.add('bg-brand-orange', 'w-5');
+          } else {
+            dot.classList.remove('bg-brand-orange', 'w-5');
+            dot.classList.add('bg-gray-300', 'w-2.5');
+          }
+        });
+      }
+
+      prevBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        updateSlide(currentIndex - 1);
+        resetAutoPlay();
+      });
+
+      nextBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        updateSlide(currentIndex + 1);
+        resetAutoPlay();
+      });
+
+      dots.forEach((dot, idx) => {
+        dot.addEventListener('click', (e) => {
+          e.preventDefault();
+          updateSlide(idx);
+          resetAutoPlay();
+        });
+      });
+
+      function startAutoPlay() {
+        stopAutoPlay();
+        autoPlayTimer = setInterval(() => {
+          updateSlide(currentIndex + 1);
+        }, 4000);
+      }
+
+      function stopAutoPlay() {
+        if (autoPlayTimer) clearInterval(autoPlayTimer);
+      }
+
+      function resetAutoPlay() {
+        stopAutoPlay();
+        startAutoPlay();
+      }
+
+      if (container) {
+        container.addEventListener('mouseenter', stopAutoPlay);
+        container.addEventListener('mouseleave', startAutoPlay);
+      }
+
+      startAutoPlay();
+    });
+  </script>
+</body>
+</html>
